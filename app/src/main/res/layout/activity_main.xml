@@ -3,6 +3,7 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/fundo"
@@ -14,7 +15,9 @@
         android:layout_height="500dp"
         android:scaleType="centerCrop"
         android:src="@drawable/dunadois"
+        android:contentDescription="@string/app_name"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -34,6 +37,7 @@
         android:layout_marginStart="16dp"
         android:layout_marginTop="16dp"
         android:src="@drawable/netflix"
+        android:contentDescription="@string/app_name"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
@@ -41,7 +45,7 @@
         android:id="@+id/textSeries"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Séries"
+        android:text="@string/series"
         android:textColor="@color/branco"
         android:textSize="16sp"
         android:textStyle="bold"
@@ -55,7 +59,7 @@
         android:id="@+id/textFilmes"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Filmes"
+        android:text="@string/filmes"
         android:textColor="@color/branco"
         android:textSize="16sp"
         android:textStyle="bold"
@@ -70,7 +74,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginEnd="16dp"
-        android:text="Minha lista"
+        android:text="@string/minha_lista"
         android:textColor="@color/branco"
         android:textSize="16sp"
         android:textStyle="bold"
@@ -86,6 +90,7 @@
         android:layout_height="100dp"
         android:layout_marginBottom="8dp"
         android:src="@drawable/duna_logo"
+        android:contentDescription="@string/app_name"
         app:layout_constraintBottom_toTopOf="@+id/textTag2"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
@@ -95,7 +100,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="24dp"
-        android:text="Épico • Ficção Científica • Empolgante"
+        android:text="@string/tags_duna"
         android:textColor="@color/branco"
         android:textSize="13sp"
         android:textStyle="bold"
@@ -125,31 +130,35 @@
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@drawable/ic_adicionar"
-                android:tint="@color/branco" />
+                android:contentDescription="@string/minha_lista"
+                app:tint="@color/branco" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="MINHA LISTA"
+                android:text="@string/minha_lista"
+                android:textAllCaps="true"
                 android:textColor="@color/branco"
-                android:textSize="10sp"
+                android:textSize="11sp"
                 android:layout_marginTop="4dp" />
 
         </LinearLayout>
 
-        <Button
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/button_assistir"
-            android:layout_width="120dp"
-            android:layout_height="42dp"
-            android:backgroundTint="#E50914"
-            android:drawablePadding="8dp"
-            android:paddingStart="12dp"
-            android:paddingEnd="12dp"
-            android:text="▶  Assistir"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="125dp"
+            android:layout_height="51dp"
+            android:text="@string/botao_assistir"
             android:textAllCaps="false"
-            android:textColor="#FFFFFF"
-            android:textSize="14sp"
-            android:textStyle="bold" />
+            android:textColor="@color/branco"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/primaria"
+            app:cornerRadius="26dp"
+            app:icon="@drawable/ic_media_play"
+            app:iconGravity="textStart"
+            app:iconTint="@color/branco" />
 
         <LinearLayout
             android:layout_width="wrap_content"
@@ -162,14 +171,15 @@
                 android:layout_width="28dp"
                 android:layout_height="28dp"
                 android:src="@drawable/ic_detalhes"
-                android:tint="@color/branco" />
+                android:contentDescription="@string/botao_detalhes"
+                app:tint="@color/branco" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="DETALHES"
+                android:text="@string/botao_detalhes"
                 android:textColor="@color/branco"
-                android:textSize="10sp"
+                android:textSize="11sp"
                 android:layout_marginTop="4dp" />
 
         </LinearLayout>
@@ -182,12 +192,12 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="20dp"
-        android:text="Lançamentos"
+        android:text="@string/lancamentos"
         android:textColor="@color/branco"
         android:textSize="18sp"
         android:textStyle="bold"
-        app:layout_constraintTop_toBottomOf="@+id/imageCapa"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageCapa" />
 
     <ImageView
         android:id="@+id/imgLancamento1"
@@ -196,6 +206,7 @@
         android:layout_marginTop="10dp"
         android:scaleType="centerCrop"
         android:src="@drawable/duna2021"
+        android:contentDescription="@string/lancamentos"
         app:layout_constraintStart_toStartOf="@+id/textLancamentos"
         app:layout_constraintTop_toBottomOf="@+id/textLancamentos" />
 
@@ -206,6 +217,7 @@
         android:layout_marginStart="10dp"
         android:scaleType="centerCrop"
         android:src="@drawable/dunaptdois"
+        android:contentDescription="@string/lancamentos"
         app:layout_constraintStart_toEndOf="@+id/imgLancamento1"
         app:layout_constraintTop_toTopOf="@+id/imgLancamento1" />
 
@@ -216,6 +228,7 @@
         android:layout_marginStart="10dp"
         android:scaleType="centerCrop"
         android:src="@drawable/interstellar"
+        android:contentDescription="@string/lancamentos"
         app:layout_constraintStart_toEndOf="@+id/imgLancamento2"
         app:layout_constraintTop_toTopOf="@+id/imgLancamento2" />
 
@@ -223,12 +236,13 @@
         android:id="@+id/nomeAluna"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:text="Jordana do Amaral Geolando"
-        android:textColor="@color/branco"
+        android:layout_marginBottom="4dp"
         android:alpha="0.8"
+        android:text="@string/nome_aluna"
+        android:textColor="@color/branco"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
         app:layout_constraintStart_toStartOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

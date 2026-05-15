@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="series">Serien</string>
+    <string name="filmes">Filme</string>
+    <string name="minha_lista">Meine Liste</string>
+    <string name="tags_duna">Episch • Sci-Fi • Spannend</string>
+    <string name="botao_assistir">Abspielen</string>
+    <string name="botao_detalhes">Details</string>
+    <string name="lancamentos">Neuerscheinungen</string>
+</resources>

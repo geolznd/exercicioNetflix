@@ -1,3 +1,11 @@
 <resources>
-    <string name="app_name">exercicioNetflix</string>
+    <string name="app_name" translatable="false">exercicioNetflix</string>
+    <string name="series">Séries</string>
+    <string name="filmes">Filmes</string>
+    <string name="minha_lista">Minha lista</string>
+    <string name="tags_duna">Épico • Ficção Científica • Empolgante</string>
+    <string name="botao_assistir">Assistir</string>
+    <string name="botao_detalhes">DETALHES</string>
+    <string name="lancamentos">Lançamentos</string>
+    <string name="nome_aluna" translatable="false">Jordana do Amaral Geolando</string>
 </resources>
